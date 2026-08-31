@@ -133,7 +133,7 @@ export function BillingClient() {
     setIsPreviewing(false);
     
     if (res.success) {
-      setPickList(res.pickList);
+      setPickList(res.pickList ?? []);
       setShowConfirmModal(true);
     } else {
       alert("Failed to generate picklist: " + res.error);
